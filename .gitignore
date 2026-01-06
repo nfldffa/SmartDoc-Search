@@ -1,0 +1,11 @@
+# Abaikan virtual environment
+venv/
+
+# Abaikan database lokal
+db_storage/
+
+# Abaikan file cache Python
+__pycache__/
+
+# Opsional: Jika PDF Anda bersifat pribadi/rahasia, hapus tanda pagar di bawah:
+data/
